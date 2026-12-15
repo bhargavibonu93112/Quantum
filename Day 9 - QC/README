@@ -1,0 +1,31 @@
+Grover's Algorithm
+Introduction
+
+Grover's Algorithm is a quantum search algorithm developed by Lov Grover in 1996. It provides a quadratic speedup for searching an unsorted database, reducing the search complexity from O(N) in classical computing to O(√N) in quantum computing.
+
+How It Works
+Creates a superposition of all possible states.
+Uses an Oracle to mark the target state.
+Applies Amplitude Amplification (Diffusion Operator) to increase the probability of the correct answer.
+Repeats the process multiple times.
+Measures the qubits to obtain the desired result with high probability.
+Key Components
+Qubits
+Superposition
+Oracle
+Diffusion Operator
+Quantum Interference
+Measurement
+Applications
+Database Search
+Cryptography
+Optimization Problems
+Pattern Matching
+Quantum Machine Learning
+Advantages
+Faster than classical search algorithms for unstructured data.
+Demonstrates the power of quantum parallelism.
+Serves as a foundation for many quantum optimization techniques.
+Conclusion
+
+Grover's Algorithm is one of the most important quantum algorithms, showcasing how quantum computing can significantly improve search efficiency. Its quadratic speedup makes it a key topic in both quantum research and practical quantum applications.
